@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王立人 Liren Wang · 华东师范大学生命科学学院</title>
+<style>
+:root { --navy:#0E2841; --teal:#156082; --orange:#E97132; --ink:#1F2933;
+        --muted:#5B6673; --line:#E3E8ED; --panel:#F4F6F8; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+       "Microsoft YaHei","Segoe UI",sans-serif; color:var(--ink); background:#fff; line-height:1.65; }
+html.en .zh { display:none; }
+html:not(.en) .en { display:none; }
+a { color:var(--navy); text-decoration:none; }
+a:hover { color:var(--orange); }
+.wrap { max-width:1000px; margin:0 auto; padding:0 28px; }
+header { border-bottom:1px solid var(--line); position:sticky; top:0;
+          background:rgba(255,255,255,.95); backdrop-filter:blur(4px); z-index:10; }
+header .wrap { display:flex; align-items:center; justify-content:space-between; height:56px; }
+.brand { font-weight:700; color:var(--navy); font-size:15px; }
+nav a { font-size:13.5px; color:var(--muted); margin-right:16px; }
+nav a:hover { color:var(--navy); }
+.lang-switch a { font-size:12.5px; padding:4px 12px; margin-left:6px;
+    border:1px solid var(--line); border-radius:999px; color:var(--muted); }
+.lang-switch a.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+.hero { display:flex; gap:40px; padding:42px 0 6px; }
+.hero .side { flex:0 0 190px; }
+.avatar { width:160px; height:160px; border-radius:10px; object-fit:cover;
+           border:1px solid var(--line); display:block; }
+h1.name { font-size:24px; margin:16px 0 2px; color:var(--navy); line-height:1.3; }
+.role-line { color:var(--muted); font-size:13px; margin:0; }
+.affil { font-size:13.5px; margin-top:10px; }
+.email-btn { display:inline-block; margin-top:14px; padding:7px 16px;
+              border:1.5px solid var(--navy); border-radius:6px; font-size:13px; }
+.email-btn:hover { background:var(--navy); color:#fff; }
+.hero .intro { flex:1; padding-top:2px; }
+.hero .intro p { margin:0 0 12px; font-size:15px; }
+section { padding:24px 0 4px; }
+section h2 { font-size:18px; color:var(--navy); border-left:4px solid var(--orange);
+              padding-left:12px; margin:0 0 10px; }
+section h2 small { color:var(--muted); font-weight:400; font-size:13px; margin-left:8px; }
+.rep-card { background:var(--panel); border-left:3px solid var(--orange);
+             padding:14px 18px; margin:12px 0; border-radius:0 8px 8px 0; }
+.badge { display:inline-block; font-size:11px; color:var(--orange);
+          border:1px solid var(--orange); border-radius:4px; padding:0 6px; margin-bottom:6px; }
+.pub-title { font-size:15px; font-weight:600; color:var(--navy); line-height:1.5; }
+.pub-authors { font-size:12px; color:var(--muted); margin-top:3px; }
+.pub-meta { font-size:12.5px; color:var(--muted); margin-top:5px; }
+.pub-meta .role { color:var(--orange); margin-left:10px; }
+.pub-meta .note { margin-left:10px; }
+ul.pubs, ul.tools { list-style:none; margin:0; padding:0; }
+ul.pubs li { padding:13px 0; border-bottom:1px solid var(--line); }
+ul.pubs li:last-child, ul.tools li:last-child { border-bottom:none; }
+ul.tools li { padding:12px 0; border-bottom:1px solid var(--line); }
+.t-name { font-weight:600; font-size:14.5px; }
+.t-desc { font-size:13px; color:var(--muted); margin-top:2px; }
+footer { border-top:1px solid var(--line); margin-top:34px; padding:18px 0 30px;
+          color:var(--muted); font-size:12.5px; text-align:center; }
+@media (max-width:760px) {
+  .hero { flex-direction:column; gap:8px; }
+  .hero .side { flex:none; text-align:center; }
+  .avatar { margin:0 auto; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">王立人 <span class="zh">·</span> Liren Wang</div>
+  <nav>
+    <a href="#about"><span class="zh">关于</span><span class="en">About</span></a>
+    <a href="#publications"><span class="zh">论文</span><span class="en">Publications</span></a>
+    <a href="#tools"><span class="zh">工具与资源</span><span class="en">Tools</span></a>
+  </nav>
+  <div class="lang-switch"><a href="#" data-lang="zh">中文</a><a href="#" data-lang="en">EN</a></div>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="side">
+      <img class="avatar" src="assets/avatar.jpg" alt="avatar">
+      <h1 class="name">王立人<br>Liren Wang</h1>
+      <p class="role-line"><span class="zh">副教授（准聘）</span><span class="en">Associate Professor (Tenure-Track)</span></p>
+      <div class="affil"><span class="zh">华东师范大学生命科学学院</span><span class="en">School of Life Sciences, East China Normal University</span></div>
+      <a class="email-btn" href="mailto:lrwang@bio.ecnu.edu.cn">lrwang@bio.ecnu.edu.cn</a>
+    </div>
+    <div class="intro" id="about">
+      <section>
+        <h2><span class="zh">关于我</span><span class="en">About</span></h2>
+        <span class="zh"><p>王立人，华东师范大学生命科学学院副教授（准聘）。2015 年于华东师范大学获生物医学博士学位（导师：刘明耀教授），2011–2013 年在美国 Van Andel Institute 访学，之后留校从事专职科研工作，2023 年 9 月起任现职。</p>
+<p>研究方向为 CRISPR/Cas9 基因编辑工具开发与基因治疗：构建高效、精准的 Cas9 与碱基编辑器，开发小型化 Cas12f / IscB 编辑系统，并在血友病、β-地中海贫血、遗传性肝病等疾病模型中验证基因修复与治疗策略。</p>
+<p>主持国家自然科学基金面上项目与青年项目；获 2025 年上海市科学技术一等奖（第九完成人）、2023 年海南省自然科学一等奖（第四完成人）。</p></span><span class="en"><p>Liren Wang is an Associate Professor (Tenure-Track) at the School of Life Sciences, East China Normal University. He received his Ph.D. in biomedicine from East China Normal University in 2015 (advisor: Prof. Mingyao Liu) and was a visiting scholar at the Van Andel Institute (USA) from 2011 to 2013. After years as a full-time research fellow at ECNU, he was appointed Associate Professor in September 2023.</p>
+<p>His research focuses on CRISPR/Cas9 genome-editing tools and gene therapy: engineering efficient and precise Cas9 and base editors, developing miniature Cas12f / IscB systems, and validating gene-correction and therapeutic strategies in animal models of hemophilia, β-thalassemia, and inherited liver diseases.</p>
+<p>He leads NSFC General and Young Scientist projects, and received the 2025 Shanghai Science and Technology First Prize (9th contributor) and the 2023 Hainan Natural Science First Prize (4th contributor).</p></span>
+      </section>
+    </div>
+  </div>
+
+  <section id="publications">
+    <h2><span class="zh">代表论文</span><span class="en">Selected Publications</span>
+        <small><span class="zh">完整列表见下</span><span class="en">full list below</span></small></h2>
+    <div class="rep-card"><span class="badge"><span class="zh">代表作</span><span class="en">Representative</span></span>
+<div class="pub-title"><a href="https://doi.org/10.1038/s41586-026-10794-z" target="_blank" rel="noopener">Precise DNA Base Editing Using AlphaFold3-Based Contact Modelling</a></div><div class="pub-authors">Meng, H.; Lei, Z.; Yan, Y.; Wang, L.; Zhang, S.; Rao, X.; Shao, C.; Zhang, X.; Chen, K.; Yang, L.; Liu, R.; Yang, G.; Shen, R.; Gu, R.; Wang, X.; Wang, Y.; Lu, S.; Lv, Z.; He, B.; Wen, H.; Li, D.; Yi, C.</div><div class="pub-meta"><span class="pub-venue">Nature 656 (8127), 463–473 (2026)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div>
+</div>
+<div class="rep-card"><span class="badge"><span class="zh">代表作</span><span class="en">Representative</span></span>
+<div class="pub-title"><a href="https://doi.org/10.1038/s41467-026-69678-5" target="_blank" rel="noopener">Engineered Un1Cas12f1 for Multiplex Genome Editing with Enhanced Activity and Targeting Scope</a></div><div class="pub-authors">Huo, Y.; Mei, J.; Zhang, D.; Yan, B.; Zhang, D.; Dong, C.; Yin, S.; Liu, M.; Wang, X.; Chen, D.; Guan, Y.; Song, G.; Du, B.; Wang, Y.; Zheng, Z.; Liu, H.; Li, D.; Yang, L.; Wang, L.</div><div class="pub-meta"><span class="pub-venue">Nature Communications 17, 2918 (2026)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div>
+</div>
+<div class="rep-card"><span class="badge"><span class="zh">代表作</span><span class="en">Representative</span></span>
+<div class="pub-title"><a href="https://doi.org/10.1038/s41589-024-01595-4" target="_blank" rel="noopener">Engineering APOBEC3A Deaminase for Highly Accurate and Efficient Base Editing</a></div><div class="pub-authors">Yang, L.; Huo, Y.; Wang, M.; Zhang, D.; Zhang, T.; Wu, H.; Rao, X.; Meng, H.; Yin, S.; Mei, J.; Zhang, D.; Chen, X.; Lv, J.; Liu, M.; Cheng, Y.; Guan, Y.; Feng, B.; Song, G.; Yi, C.; Liu, M.; Zeng, F.; Wang, L.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Nature Chemical Biology 20 (9), 1176–1187 (2024)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div>
+</div>
+    <h2 style="margin-top:26px"><span class="zh">全部论文</span><span class="en">All Publications</span></h2>
+    <ul class="pubs">
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.molcel.2024.07.007" target="_blank" rel="noopener">Engineering IscB to Develop Highly Efficient Miniature Editing Tools in Mammalian Cells and Embryos</a></div><div class="pub-authors">Xue, N.; Hong, D.; Zhang, D.; Wang, Q.; Zhang, S.; Yang, L.; Chen, X.; Li, Y.; Han, H.; Hu, C.; Liu, M.; Song, G.; Guan, Y.; Wang, L.; Zhu, Y.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Molecular Cell 84 (16), 3128–3140.e4 (2024)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.stem.2024.04.022" target="_blank" rel="noopener">Efficient Expansion and CRISPR-Cas9-Mediated Gene Correction of Patient-Derived Hepatocytes for Treatment of Inherited Liver Diseases</a></div><div class="pub-authors">Zhang, K.; Wan, P.; Wang, L.; Wang, Z.; Tan, F.; Li, J.; Ma, X.; Cen, J.; Yuan, X.; Liu, Y.; Sun, Z.; Cheng, X.; Liu, Y.; Liu, X.; Hu, J.; Zhong, G.; Li, D.; Xia, Q.; Hui, L.</div><div class="pub-meta"><span class="pub-venue">Cell Stem Cell 31 (8), 1187–1202.e8 (2024)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.ymthe.2022.11.014" target="_blank" rel="noopener">Engineering of Efficiency-Enhanced Cas9 and Base Editors with Improved Gene Therapy Efficacies</a></div><div class="pub-authors">Yin, S.; Zhang, M.; Liu, Y.; Sun, X.; Chen, X.; Yang, L.; Huo, Y.; Yang, J.; Zhang, X.; Han, H.; Zhang, J.; Li, G.-Y.; Xiao, M.-M.; Guan, Y.; Liu, M.; Hu, J.; Wang, L.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Molecular Therapy 31, 744–759 (2023)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1002/advs.202201352" target="_blank" rel="noopener">Stable Transgenic Mouse Strain with Enhanced Photoactivatable Cre Recombinase for Spatiotemporal Genome Manipulation</a></div><div class="pub-authors">Li, H.; Wu, Y.; Qiu, Y.; Li, X.; Guan, Y.; Cao, X.; Liu, M.; Zhang, D.; Huang, S.; Lin, L.; Hui, L.; Ma, X.; Liu, M.; Zhang, X.; Wang, L.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Advanced Science 9, 2201352 (2022)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.jgg.2022.06.001" target="_blank" rel="noopener">Long-Term Correction of Hemophilia B through CRISPR/Cas9 Induced Homology-Independent Targeted Integration</a></div><div class="pub-authors">Chen, X.; Niu, X.; Liu, Y.; Zheng, R.; Yang, L.; Lu, J.; Yin, S.; Wei, Y.; Pan, J.; Sayed, A.; Ma, X.; Liu, M.; Jing, F.; Liu, M.; Hu, J.; Wang, L.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Journal of Genetics and Genomics 49, 1114–1126 (2022)</span> <span class="role"><span class="zh">共同通讯作者</span><span class="en">Co-corresponding author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.ajhg.2021.03.005" target="_blank" rel="noopener">Epigenetic Inactivation of ERF Reactivates γ-Globin Expression in β-Thalassemia</a></div><div class="pub-authors">Bao, X.; Zhang, X.; Wang, L.; Wang, Z.; Huang, J.; Zhang, Q.; Ye, Y.; Liu, Y.; Chen, D.; Zuo, Y.; Liu, Q.; Xu, P.; Huang, B.; Fang, J.; Lao, J.; Feng, X.; Li, Y.; Kurita, R.; Nakamura, Y.; Yu, W.; Ju, C.; Huang, C.; Mohandas, N.; Li, D.; Zhao, C.; Xu, X.</div><div class="pub-meta"><span class="pub-venue">The American Journal of Human Genetics 108 (4), 709–721 (2021)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.kint.2020.04.049" target="_blank" rel="noopener">CRISPR/Cas9-Mediated Metabolic Pathway Reprogramming in a Novel Humanized Rat Model Ameliorates Primary Hyperoxaluria Type 1</a></div><div class="pub-authors">Zheng, R.; Li, Y.; Wang, L.; Fang, X.; Zhang, J.; He, L.; Yang, L.; Li, D.; Geng, H.</div><div class="pub-meta"><span class="pub-venue">Kidney International 98 (4), 947–957 (2020)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1038/s41422-019-0267-z" target="_blank" rel="noopener">Reactivation of γ-Globin Expression through Cas9 or Base Editor to Treat β-Hemoglobinopathies</a></div><div class="pub-authors">Wang, L.; Li, L.; Ma, Y.; Hu, H.; Li, Q.; Yang, Y.; Liu, W.; Yin, S.; Li, W.; Fu, B.; Kurita, R.; Nakamura, Y.; Liu, M.; Lai, Y.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Cell Research 30 (3), 276–278 (2020)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1016/j.ymthe.2020.05.001" target="_blank" rel="noopener">Amelioration of an Inherited Metabolic Liver Disease through Creation of a De Novo Start Codon by Cytidine Base Editing</a></div><div class="pub-authors">Yang, L.; Wang, L.; Huo, Y.; Chen, X.; Yin, S.; Hu, Y.; Zhang, X.; Zheng, R.; Geng, H.; Han, H.; Ma, X.; Liu, M.; Li, H.; Yu, W.; Liu, M.; Wang, J.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Molecular Therapy 28 (7), 1673–1683 (2020)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1007/s13238-018-0568-x" target="_blank" rel="noopener">Increasing Targeting Scope of Adenosine Base Editors in Mouse and Rat Embryos through Fusion of TadA Deaminase with Cas9 Variants</a></div><div class="pub-authors">Yang, L.; Zhang, X.; Wang, L.; Yin, S.; Zhu, B.; Xie, L.; Duan, Q.; Hu, H.; Zheng, R.; Wei, Y.; Peng, L.; Han, H.; Zhang, J.; Qiu, W.; Geng, H.; Siwko, S.; Zhang, X.; Liu, M.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Protein &amp; Cell 9 (9), 814–819 (2018)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span> <span class="note"><span class="zh">2019 年第 10 卷第 9 期 700 页刊有勘误</span><span class="en">corrigendum in 10 (9), 700 (2019)</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1038/srep17517" target="_blank" rel="noopener">Large Genomic Fragment Deletion and Functional Gene Cassette Knock-In via Cas9 Protein Mediated Genome Editing in One-Cell Rodent Embryos</a></div><div class="pub-authors">Wang, L.; Shao, Y.; Guan, Y.; Li, L.; Wu, L.; Chen, F.; Liu, M.; Chen, H.; Ma, Y.; Ma, X.; Liu, M.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Scientific Reports 5, 17517 (2015)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+<li><div class="pub-title"><a href="https://doi.org/10.1038/nprot.2014.171" target="_blank" rel="noopener">CRISPR/Cas-Mediated Genome Editing in the Rat via Direct Injection of One-Cell Embryos</a></div><div class="pub-authors">Shao, Y.; Guan, Y.; Wang, L.; Qiu, Z.; Liu, M.; Chen, Y.; Wu, L.; Li, Y.; Ma, X.; Liu, M.; Li, D.</div><div class="pub-meta"><span class="pub-venue">Nature Protocols 9 (10), 2493–2512 (2014)</span> <span class="role"><span class="zh">共同第一作者</span><span class="en">Co-first author</span></span></div></li>
+</ul>
+  </section>
+
+  <section id="tools">
+    <h2><span class="zh">工具与资源</span><span class="en">Tools &amp; Resources</span></h2>
+    <div style="font-size:14.5px"><span class="zh"><p>Detect-seq 是课题组开发的基于化学标记与生物素富集的全基因组脱靶检测方法，用于无偏好评估胞嘧啶碱基编辑器（CBE）及 DdCBE 的脱靶编辑。开源代码与 Snakemake 分析流程托管在 GitHub。</p></span><span class="en"><p>Detect-seq is a chemical labeling and biotin pull-down approach developed by our group for unbiased, genome-wide off-target evaluation of programmable cytosine base editors (and DdCBEs). The code and the Snakemake workflow are open-sourced on GitHub.</p></span></div>
+    <ul class='tools'>
+<li><div class="t-name"><a href="https://github.com/menghaowei/Detect-seq" target="_blank" rel="noopener"><span class="zh">Detect-seq 代码仓库（GitHub）</span><span class="en">Detect-seq source code (GitHub)</span></a></div><div class="t-desc"><span class="zh">全流程分析代码与 Snakemake 工作流</span><span class="en">Analysis code and Snakemake workflow</span></div></li>
+<li><div class="t-name"><a href="https://www.detect-seq.com" target="_blank" rel="noopener"><span class="zh">Detect-seq 项目网站</span><span class="en">Detect-seq project website</span></a></div><div class="t-desc"><span class="zh">方法介绍与更新日志</span><span class="en">Method overview and changelog</span></div></li>
+<li><div class="t-name"><a href="https://doi.org/10.1038/s41592-021-01172-w" target="_blank" rel="noopener"><span class="zh">原始方法论文 · Nature Methods (2021)</span><span class="en">Original paper · Nature Methods (2021)</span></a></div><div class="t-desc"><span class="zh">Detect-seq reveals out-of-protospacer editing and target-strand editing by cytosine base editors</span><span class="en">Detect-seq reveals out-of-protospacer editing and target-strand editing by cytosine base editors</span></div></li>
+<li><div class="t-name"><a href="https://doi.org/10.1038/s41596-023-00837-4" target="_blank" rel="noopener"><span class="zh">实验流程论文 · Nature Protocols (2023)</span><span class="en">Protocol paper · Nature Protocols (2023)</span></a></div><div class="t-desc"><span class="zh">Detect-seq, a chemical labeling and biotin pull-down approach for the unbiased and genome-wide off-target evaluation of programmable cytosine base editors</span><span class="en">Detect-seq, a chemical labeling and biotin pull-down approach for the unbiased and genome-wide off-target evaluation of programmable cytosine base editors</span></div></li>
+</ul>
+  </section>
+</div>
+
+<footer>
+  <div>© 2026 王立人 · Liren Wang · <span class="zh">本站托管于 GitHub Pages</span><span class="en">Hosted on GitHub Pages</span></div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var links = [].slice.call(document.querySelectorAll('.lang-switch a'));
+  function apply(l) {
+    root.classList.toggle('en', l === 'en');
+    links.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('data-lang') === l);
+    });
+  }
+  var param = new URLSearchParams(location.search).get('lang');
+  var l = param || (typeof localStorage !== 'undefined' && localStorage.getItem('lang')) ||
+          (navigator.language && navigator.language.slice(0, 2).toLowerCase() === 'zh' ? 'zh' : 'en');
+  apply(l);
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var l2 = a.getAttribute('data-lang');
+      apply(l2);
+      try { localStorage.setItem('lang', l2); } catch (err) {}
+      history.replaceState(null, '', location.pathname + location.search.replace(/[?&]lang=[a-z]+/, ''));
+    });
+  });
+})();
+</script>
+</body>
+</html>
