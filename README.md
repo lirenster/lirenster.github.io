@@ -9,7 +9,7 @@ homepage/
 ├── input/                 ← 只读资料包，改网站内容只改这里
 │   ├── bio.md             姓名 / 职称 / 单位 / 邮箱 + 中英文简介
 │   ├── publications.md    论文列表（真实 DOI、共同一作/通讯标记；- rep: yes 表示代表作）
-│   ├── courses_tools.md   工具与资源（Detect-seq 仓库、官网、两篇原文）
+│   ├── courses_tools.md   工具与资源（ContactSeek / haA3A-CBE / evoCas12f）
 │   └── avatar.jpg         头像（1:1，裁剪自证件照）
 ├── build.py               零依赖生成器：input/ → index.html + assets/avatar.jpg
 ├── index.html             生成的站点（提交到仓库，GitHub Pages 直接托管）
